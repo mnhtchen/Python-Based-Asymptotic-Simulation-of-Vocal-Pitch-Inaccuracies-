@@ -1,7 +1,8 @@
 # Python-Based-Asymptotic-Simulation-of-Vocal-Pitch-Inaccuracies-
 This project is inspired from hearing people sing out of tune. I have identified two ways one can be out of tune:
 1. note is too close to their frequency limit
-2. random inaccuracy 
+2. random inaccuracy
+
 We attempt to tackle both problems in this program, outputting an array and sound of what 'badsinging' sounds like subject to a few parameters. Below I introduce some commands I have defined in this project. 
 
 notetofreq(notes)
