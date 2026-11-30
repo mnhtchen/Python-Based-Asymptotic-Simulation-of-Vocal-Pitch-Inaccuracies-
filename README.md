@@ -29,6 +29,8 @@ f=fmax-fmax/k*log(1+exp((fmax-faim)*k/fmax))
 
 The does not account for frequencies below, which is a limitation of this programme, which mainly aims to tackle high frequency induced inaccuracies. 
 
+The faim for each attempt is also dependent on the previous note output. If the singer has already sung a note out of tune, they will aim for the next note based off the wrong previous note. When the next note is lower than the previous, we use the actual interval. This is what causes choirs to go flat on longer acapella passages.  
+
 After feeding faim through the function, we the randomise the frequency output by a Gaussian distribution with standard deviation a to account for random inaccuracies in pitch. 
 
 play_pitch(freqs,duration)
